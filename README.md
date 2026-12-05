@@ -195,13 +195,13 @@ Example response from the API reference, abridged — real values depend on the 
 | `street` | string |  |
 | `remarks` | string |  |
 | `latitude` | number |  |
-| `lot_size` | object |  |
+| `lot_size` | null |  |
 | `is_redfin` | boolean |  |
 | `key_facts` | string[] |  |
 | `longitude` | number |  |
 | `agent_name` | string |  |
 | `listing_id` | integer |  |
-| `open_house` | object |  |
+| `open_house` | null |  |
 | `year_built` | integer |  |
 | `broker_name` | string |  |
 | `has_3d_tour` | boolean |  |
@@ -376,13 +376,13 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].street` | string |  |
 | `results[].remarks` | string |  |
 | `results[].latitude` | number |  |
-| `results[].lot_size` | object |  |
+| `results[].lot_size` | null |  |
 | `results[].is_redfin` | boolean |  |
 | `results[].key_facts` | string[] |  |
 | `results[].longitude` | number |  |
 | `results[].agent_name` | string |  |
 | `results[].listing_id` | integer |  |
-| `results[].open_house` | object |  |
+| `results[].open_house` | null |  |
 | `results[].year_built` | integer |  |
 | `results[].broker_name` | string |  |
 
