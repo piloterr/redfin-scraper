@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Redfin Property API](#redfin-property-api) | `/v2/redfin/property` | 1 | Read one for-sale Redfin home. Pass the url from search, which already includes the market id. The response is a flat listing, the same fields as one search result. |
-| [Redfin Search API](#redfin-search-api) | `/v2/redfin/search` | 1 | Search for-sale homes on Redfin from a city, neighborhood, or county link. Each listing url includes the market id to pass to the property endpoint. |
+| [Redfin Property API](#redfin-property-api) | `/v2/redfin/property` | 100 | Read one for-sale Redfin home. Pass the url from search, which already includes the market id. The response is a flat listing, the same fields as one search result. |
+| [Redfin Search API](#redfin-search-api) | `/v2/redfin/search` | 100 | Search for-sale homes on Redfin from a city, neighborhood, or county link. Each listing url includes the market id to pass to the property endpoint. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one for-sale Redfin home. Pass the url from search, which already includes the market id. The response is a flat listing, the same fields as one search result.
 
-`GET | POST https://api.piloterr.com/v2/redfin/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/redfin/property` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -210,7 +210,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search for-sale homes on Redfin from a city, neighborhood, or county link. Each listing url includes the market id to pass to the property endpoint.
 
-`GET | POST https://api.piloterr.com/v2/redfin/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/redfin/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -428,7 +428,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/redfin/property` **1**, `/v2/redfin/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/redfin/property` **100**, `/v2/redfin/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Redfin API return?
 
