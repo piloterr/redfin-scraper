@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node property.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.redfin.com/WA/Seattle/1120-8th-Ave-98101/unit-1603/home/14602?region_id=16163&region_type=6",
+  "query": "https://www.redfin.com/WA/Seattle/3627-Gilman-Ave-W-98199/home/45464378?region_id=16163&region_type=6",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/redfin/property?${params}`, {

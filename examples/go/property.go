@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.redfin.com/WA/Seattle/1120-8th-Ave-98101/unit-1603/home/14602?region_id=16163&region_type=6")
+	params.Set("query", "https://www.redfin.com/WA/Seattle/3627-Gilman-Ave-W-98199/home/45464378?region_id=16163&region_type=6")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/redfin/property?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
